@@ -7,9 +7,9 @@ import (
 
 // NumberOrString handles fields that the UniFi controller encodes as either a
 // JSON string or a JSON number, such as the `date` of a device SSH key (a
-// string on older controllers, a number on UniFi Network 10.x). The value keeps
-// the text it was decoded from. On encoding, a value that reads as a JSON
-// number is written as a number and anything else as a string, so a
+// number on UniFi Network 11.0.104, where the SDK had expected a string). The
+// value keeps the text it was decoded from. On encoding, a value that reads as
+// a JSON number is written as a number and anything else as a string, so a
 // read-modify-write sends the field back in the form the controller sent it.
 type NumberOrString string
 

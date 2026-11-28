@@ -8,8 +8,8 @@ import (
 )
 
 // TestMgmtSSHKeyDate checks an SSH key's date decodes whether the controller
-// sends it as a number (UniFi Network 10.x) or as a string (older
-// controllers), and is sent back in the same form.
+// sends it as a number (UniFi Network 11.0.104) or as a string, and is sent
+// back in the same form.
 func TestMgmtSSHKeyDate(t *testing.T) {
 	cases := []struct {
 		name     string

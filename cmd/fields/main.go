@@ -670,8 +670,8 @@ func main() {
 				return nil
 			}
 		case "SettingMgmt":
-			// UniFi Network 10.x sends an SSH key's date as a number, older
-			// controllers as a string.
+			// UniFi Network 11.0.104 sends an SSH key's date as a number; the
+			// type takes a string as well.
 			sshKeyField := NewFieldInfo(resource.StructName+"SSHKeys", "x_ssh_keys", "struct", "", false, false, false, "")
 			sshKeyField.Fields = map[string]*FieldInfo{
 				"name":        NewFieldInfo("Name", "name", fields.String, "", false, false, false, ""),
